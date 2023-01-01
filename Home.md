@@ -1,3 +1,3 @@
-Welcome to the Incogine Editor wiki!
+Welcome to the wiki page of Incogine Editor.
 
-Just putting this things here, nothing else to add.
+In this wiki, we'll gather around on how you use Incogine Editor.
